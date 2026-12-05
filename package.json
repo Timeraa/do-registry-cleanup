@@ -49,7 +49,7 @@
     "bumpp": "^9.5.2",
     "commander": "^12.1.0",
     "eslint": "^9.9.0",
-    "minimatch": "^10.0.1",
+    "minimatch": "^11.0.0",
     "p-map": "^7.0.2",
     "semver": "^7.6.3",
     "typescript": "^5.5.4",
